@@ -1,0 +1,12 @@
+.contact { background: linear-gradient(rgba(0,0,0,.85), rgba(0,0,0,.85)),
+  url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1600') center/cover; }
+.contact-grid { display:grid; grid-template-columns:1fr 1fr; gap:50px; }
+.contact-info-item { display:flex; gap:16px; margin-bottom:28px; align-items:flex-start; }
+.contact-info-item .icon { width:48px; height:48px; background:rgba(245,184,0,.15); color:var(--gold); display:flex; align-items:center; justify-content:center; border-radius:50%; flex-shrink:0; }
+.contact-info-item h5 { color:var(--gold); letter-spacing:2px; font-size:.85rem; text-transform:uppercase; margin-bottom:6px; }
+.contact-info-item p { color:#ddd; font-size:.9rem; }
+.contact-form { display:grid; gap:16px; }
+.contact-form input, .contact-form textarea { width:100%; padding:14px 18px; background:rgba(255,255,255,.05); border:1px solid var(--border); color:#fff; border-radius:var(--radius); font-family:inherit; font-size:.9rem; transition:var(--transition); }
+.contact-form input:focus, .contact-form textarea:focus { outline:none; border-color:var(--gold); }
+.contact-form textarea { min-height:140px; resize:vertical; }
+.contact-form button { border:none; }

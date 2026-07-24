@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>contactgym</title>
+         <link rel="stylesheet" href="contact.css">
+        <link rel="stylesheet" href="index.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    </head>
+    </head>
+    <body>
+        <nav class="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="logo">
+      <i class="fa-solid fa-dumbbell"></i>
+      <span>Tashia<b>FITNESS</b></span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="classes.html">Classes</a></li>
+      <li><a href="pricing.html">Pricing</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="#" class="nav-cta">Join Now</a></li>
+    </ul>
+    <button class="menu-toggle" onclick="document.getElementById('navLinks').classList.toggle('open')">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+  </div>
+</nav>
+<section class="section contact">
+  <div class="container">
+    <h2 class="section-title">Contact Us</h2>
+    <p class="section-subtitle">We'd love to hear from you. Reach out anytime!</p>
+
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="contact-info-item"><div class="icon"><i class="fa-solid fa-location-dot"></i></div><div><h5>Location</h5><p>Why do you want to know,<br>Abuja, Nigeria.</p></div></div>
+        <div class="contact-info-item"><div class="icon"><i class="fa-solid fa-phone"></i></div><div><h5>Phone</h5><p>+234 812 345 678</p></div></div>
+        <div class="contact-info-item"><div class="icon"><i class="fa-solid fa-envelope"></i></div><div><h5>Email</h5><p>info@tashiafitness.com</p></div></div>
+        <div class="contact-info-item"><div class="icon"><i class="fa-solid fa-clock"></i></div><div><h5>Opening Hours</h5><p>Mon - Sat: 6:00 AM - 10:00 PM<br>Sunday: 8:00 AM - 6:00 PM</p></div></div>
+      </div>
+
+      <form class="contact-form">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <input type="tel" placeholder="Phone Number">
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+      </form>
+    </div>
+  </div>
+</section>
+</body>
+</html>

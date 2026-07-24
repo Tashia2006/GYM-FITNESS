@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>faqgym</title>
+        <link rel="stylesheet" href="faq.css">
+        <link rel="stylesheet" href="index.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    </head>
+    </head>
+    <body>
+         <nav class="navbar">
+  <div class="nav-container">
+    <a href="index.html" class="logo">
+      <i class="fa-solid fa-dumbbell"></i>
+      <span>Tashia<b>FITNESS</b></span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="classes.html">Classes</a></li>
+      <li><a href="pricing.html">Pricing</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="#" class="nav-cta">Join Now</a></li>
+    </ul>
+    <button class="menu-toggle" onclick="document.getElementById('navLinks').classList.toggle('open')">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+  </div>
+</nav>
+        <section class="section faq">
+  <div class="container">
+    <h2 class="section-title">Frequently Asked Questions</h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-question" onclick="this.parentElement.classList.toggle('open')">What are your gym opening hours? <i class="fa-solid fa-plus"></i></button>
+        <div class="faq-answer"><p>Mon-Sat 6:00 AM - 10:00 PM and Sunday 8:00 AM - 6:00 PM.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="this.parentElement.classList.toggle('open')">Do I need to sign a long-term contract? <i class="fa-solid fa-plus"></i></button>
+        <div class="faq-answer"><p>No — flexible monthly, quarterly and yearly memberships.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="this.parentElement.classList.toggle('open')">Can I bring a guest with me? <i class="fa-solid fa-plus"></i></button>
+        <div class="faq-answer"><p>Premium members can bring one guest per week.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="this.parentElement.classList.toggle('open')">Do you offer personal training? <i class="fa-solid fa-plus"></i></button>
+        <div class="faq-answer"><p>Yes — certified personal trainers on all plans.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="this.parentElement.classList.toggle('open')">Is there a membership cancellation policy? <i class="fa-solid fa-plus"></i></button>
+        <div class="faq-answer"><p>Cancel any time with 7 days notice. No hidden fees.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="this.parentElement.classList.toggle('open')">Do you provide diet and nutrition plans? <i class="fa-solid fa-plus"></i></button>
+        <div class="faq-answer"><p>Premium members get a personalized nutrition plan.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+    </body>
+</html>
